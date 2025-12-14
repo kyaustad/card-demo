@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://dih0f1c7a8d85"]
+
+[ext_resource type="PackedScene" uid="uid://66oyqe854x8p" path="res://Content/Scenes/Card.tscn" id="1_glv2v"]
+[ext_resource type="Texture2D" uid="uid://cb3ykcf5atokm" path="res://Content/Textures/T_Knight_Card_Border.png" id="3_cm0pq"]
+[ext_resource type="Texture2D" uid="uid://bvcj6co4ay3qo" path="res://Content/Textures/T_Card_Frame_Art.png" id="3_r0du0"]
+[ext_resource type="PackedScene" uid="uid://b42ck56j1dw5j" path="res://Content/Scenes/Card_Manager.tscn" id="4_cm0pq"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="CardManager" parent="." instance=ExtResource("4_cm0pq")]
+
+[node name="Card" parent="CardManager" instance=ExtResource("1_glv2v")]
+position = Vector2(-276, 137)
+card_name = "Dragon Boi"
+card_texture = ExtResource("3_cm0pq")
+
+[node name="Card2" parent="CardManager" instance=ExtResource("1_glv2v")]
+position = Vector2(220, 120)
+card_name = "Back Boi"
+card_texture = ExtResource("3_r0du0")

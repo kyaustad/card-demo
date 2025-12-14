@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://66oyqe854x8p"]
+
+[ext_resource type="Script" uid="uid://cd0c01eaok55x" path="res://Content/Scenes/card.gd" id="1_ha5ti"]
+[ext_resource type="Texture2D" uid="uid://bvcj6co4ay3qo" path="res://Content/Textures/T_Card_Frame_Art.png" id="2_ha5ti"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nuef2"]
+size = Vector2(600, 900)
+
+[node name="Card" type="Node2D"]
+script = ExtResource("1_ha5ti")
+card_name = null
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_ha5ti")
+
+[node name="Area2D" type="Area2D" parent="."]
+scale = Vector2(0.2, 0.2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("RectangleShape2D_nuef2")
+
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]

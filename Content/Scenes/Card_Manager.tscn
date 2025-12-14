@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://b42ck56j1dw5j"]
+
+[ext_resource type="Script" uid="uid://gjybtic7uo5m" path="res://Content/Scenes/card_manager.gd" id="1_tsdkf"]
+
+[node name="CardManager" type="Node2D"]
+script = ExtResource("1_tsdkf")
